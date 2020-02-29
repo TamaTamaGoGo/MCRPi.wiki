@@ -5,6 +5,7 @@ Automatically MCPi folder will make when run second step, so you don’t need to
 
 `cd :directory:`
 
+
 Second you need to download MCPi.
 
-`gut clone `
+`gut clone https://github.com/TamaTamaGoGo/MCPi---MineCraft-for-raspberryPi.git MCPi`
