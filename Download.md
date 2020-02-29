@@ -8,4 +8,4 @@ Automatically MCPi folder will make when run second step, so you don’t need to
 
 Second you need to download MCPi.
 
-`gut clone https://github.com/TamaTamaGoGo/MCPi---MineCraft-for-raspberryPi.git MCPi`
+`git clone https://github.com/TamaTamaGoGo/MCPi---MineCraft-for-raspberryPi.git MCPi`
