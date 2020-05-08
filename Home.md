@@ -1,1 +1,1 @@
-Welcome to the MCPi---MineCraft-for-raspberryPi wiki!
+Welcome to the MCRPi---MineCraft-for-RaspberryPi wiki!
